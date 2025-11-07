@@ -1,12 +1,17 @@
 import React from 'react'
 import './elem.css'
+import {ElemContext} from '../contexts/ElemContext.js';
+import {useContext} from 'react';
 
 export default function Elem(props){
-    function katt(){
+
+    const {katt} = useContext(ElemContext)
+
+    function kattint(){
         console.log(props.adat)
-        props.katt(props.index)
+        katt(props.index)
     }
     return(
-        <div className= "elem" onClick={katt}>{props.adat}</div>
+        <div className= "elem" onClick={kattint}>{props.adat}</div>
     )
 }

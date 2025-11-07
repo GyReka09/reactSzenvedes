@@ -1,6 +1,8 @@
 import React from "react";
 import Elem from "./Elem";
 import "../Jatekter.css";
+import {ElemContext} from '../contexts/ElemContext.js';
+import {useContext} from 'react';
 
 export default function Jatekter(props) {
   return (
